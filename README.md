@@ -1,6 +1,6 @@
 # A2Z-Striver-DSA
 
-This repository contains my personal solutions to the Striver's A2Z DSA Sheet / Course by takeUforward. I am documenting my Data Structures and Algorithms journey using C++ and Python.
+This repository contains my personal solutions to the Striver's A2Z DSA Sheet / Course by takeUforward. I am documenting my Data Structures and Algorithms journey using C++, C# and Python.
 
 🌟 Why Striver's A2Z DSA Sheet?
 Striver's A2Z sheet is one of the most comprehensive and structured roadmaps available for mastering Data Structures and Algorithms from scratch to an advanced level.
